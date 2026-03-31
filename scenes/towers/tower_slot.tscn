@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://be8j518y8a2tt"]
+
+[ext_resource type="Script" uid="uid://drs3nn1pl861n" path="res://scripts/towers/tower_slot.gd" id="1_n6nee"]
+[ext_resource type="PackedScene" uid="uid://dbtuf6yhykax8" path="res://scenes/towers/archer_tower.tscn" id="2_q68pg"]
+[ext_resource type="PackedScene" path="res://scenes/towers/barracks_tower.tscn" id="3_barracks"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q68pg"]
+
+[node name="TowerSlot" type="Area2D" unique_id=833433303]
+script = ExtResource("1_n6nee")
+archer_tower_prefab = ExtResource("2_q68pg")
+barracks_tower_prefab = ExtResource("3_barracks")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1844967803]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1530210837]
+shape = SubResource("CircleShape2D_q68pg")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

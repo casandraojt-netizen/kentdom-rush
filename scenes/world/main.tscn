@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c3cafcdimuduq"]
+
+[sub_resource type="Curve2D" id="Curve2D_7dm0k"]
+
+[node name="Main" type="Node2D" unique_id=776534257]
+
+[node name="MapSprite" type="Sprite2D" parent="." unique_id=629096767]
+
+[node name="EnemyPath" type="Path2D" parent="." unique_id=2019387463]
+curve = SubResource("Curve2D_7dm0k")
+
+[node name="Towers" type="Node2D" parent="." unique_id=1099485816]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=491478485]

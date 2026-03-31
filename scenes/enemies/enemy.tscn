@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cwqla18rbyylr"]
+
+[ext_resource type="Script" uid="uid://co58iq8ep5by5" path="res://scripts/enemies/enemy.gd" id="1_7k104"]
+
+[node name="Enemy" type="PathFollow2D" unique_id=1349530643]
+script = ExtResource("1_7k104")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=949029850]
+
+[node name="HitBox" type="Area2D" parent="." unique_id=1550785331]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=949019216]
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=508032026]
+offset_right = 4.0
+offset_bottom = 27.0
+show_percentage = false
